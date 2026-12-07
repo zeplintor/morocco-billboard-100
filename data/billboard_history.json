@@ -1,27 +1,27 @@
 [
   {
-    "name": "Saad Lamjarred",
+    "name": "Zouhair Bahaoui",
     "category": "pop",
-    "score": 49.95,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/9b810d078ffa8e9121190099bd6d5368/250x250-000000-80-0-0.jpg",
+    "score": 44.65,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/1a55da69f3c650f4bda4cc9d27b82ad6/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/4042249",
-      "spotify": "https://open.spotify.com/search/Saad%20Lamjarred",
-      "anghami": "https://play.anghami.com/search/Saad%20Lamjarred"
+      "deezer": "https://www.deezer.com/artist/12526316",
+      "spotify": "https://open.spotify.com/search/Zouhair%20Bahaoui",
+      "anghami": "https://play.anghami.com/search/Zouhair%20Bahaoui"
     },
     "metrics": {
-      "deezer_fans": 505347,
-      "youtube_views": 1672715327,
-      "deezer_albums": 48
+      "deezer_fans": 217282,
+      "youtube_views": 969253416,
+      "deezer_albums": 30
     },
     "rank": 1,
-    "previous_rank": 1,
-    "evolution": "="
+    "previous_rank": 5,
+    "evolution": "▲ 4"
   },
   {
     "name": "Dj Van",
     "category": "electronic",
-    "score": 35.74,
+    "score": 35.15,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/23662f5c0bcf47b301440545d88a663a/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/14687",
@@ -29,18 +29,75 @@
       "anghami": "https://play.anghami.com/search/Dj%20Van"
     },
     "metrics": {
-      "deezer_fans": 1855292,
-      "youtube_views": 29805638,
+      "deezer_fans": 1856758,
+      "youtube_views": 3405413,
       "deezer_albums": 56
     },
     "rank": 2,
-    "previous_rank": 45,
-    "evolution": "▲ 43"
+    "previous_rank": 2,
+    "evolution": "="
+  },
+  {
+    "name": "Aymane Serhani",
+    "category": "pop",
+    "score": 33.12,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/4ce4b56b9cad5e4b5e3ca34d3b20a493/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/5384684",
+      "spotify": "https://open.spotify.com/search/Aymane%20Serhani",
+      "anghami": "https://play.anghami.com/search/Aymane%20Serhani"
+    },
+    "metrics": {
+      "deezer_fans": 215559,
+      "youtube_views": 692744595,
+      "deezer_albums": 38
+    },
+    "rank": 3,
+    "previous_rank": 6,
+    "evolution": "▲ 3"
+  },
+  {
+    "name": "Dystinct",
+    "category": "rap",
+    "score": 29.59,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/1d94ff261ce4931020ae8087e7557993/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/10807780",
+      "spotify": "https://open.spotify.com/search/Dystinct",
+      "anghami": "https://play.anghami.com/search/Dystinct"
+    },
+    "metrics": {
+      "deezer_fans": 256987,
+      "youtube_views": 590010728,
+      "deezer_albums": 78
+    },
+    "rank": 4,
+    "previous_rank": 11,
+    "evolution": "▲ 7"
+  },
+  {
+    "name": "Hamza",
+    "category": "rap",
+    "score": 26.58,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/943814c7c1558fd0afd0aafbc2ebef03/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/171998",
+      "spotify": "https://open.spotify.com/search/Hamza",
+      "anghami": "https://play.anghami.com/search/Hamza"
+    },
+    "metrics": {
+      "deezer_fans": 1250402,
+      "youtube_views": 71416828,
+      "deezer_albums": 62
+    },
+    "rank": 5,
+    "previous_rank": 4,
+    "evolution": "▼ 1"
   },
   {
     "name": "Tarik Ahmed",
     "category": "rap",
-    "score": 25.58,
+    "score": 25.75,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/95aacd71ee90ccdfa25d0d1f1b30a742/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/284040311",
@@ -49,74 +106,36 @@
     },
     "metrics": {
       "deezer_fans": 2,
-      "youtube_views": 24145082,
+      "youtube_views": 18274202,
       "deezer_albums": 1
     },
-    "rank": 3,
-    "previous_rank": 15,
-    "evolution": "▲ 12"
-  },
-  {
-    "name": "Hamza",
-    "category": "rap",
-    "score": 24.41,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/943814c7c1558fd0afd0aafbc2ebef03/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/171998",
-      "spotify": "https://open.spotify.com/search/Hamza",
-      "anghami": "https://play.anghami.com/search/Hamza"
-    },
-    "metrics": {
-      "deezer_fans": 1247072,
-      "youtube_views": 35453963,
-      "deezer_albums": 62
-    },
-    "rank": 4,
-    "previous_rank": 22,
-    "evolution": "▲ 18"
-  },
-  {
-    "name": "Zouhair Bahaoui",
-    "category": "pop",
-    "score": 24.35,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/1a55da69f3c650f4bda4cc9d27b82ad6/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/12526316",
-      "spotify": "https://open.spotify.com/search/Zouhair%20Bahaoui",
-      "anghami": "https://play.anghami.com/search/Zouhair%20Bahaoui"
-    },
-    "metrics": {
-      "deezer_fans": 217220,
-      "youtube_views": 828401371,
-      "deezer_albums": 30
-    },
-    "rank": 5,
-    "previous_rank": 5,
-    "evolution": "="
-  },
-  {
-    "name": "Aymane Serhani",
-    "category": "pop",
-    "score": 21.02,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/4ce4b56b9cad5e4b5e3ca34d3b20a493/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/5384684",
-      "spotify": "https://open.spotify.com/search/Aymane%20Serhani",
-      "anghami": "https://play.anghami.com/search/Aymane%20Serhani"
-    },
-    "metrics": {
-      "deezer_fans": 215529,
-      "youtube_views": 692119597,
-      "deezer_albums": 37
-    },
     "rank": 6,
-    "previous_rank": 6,
-    "evolution": "="
+    "previous_rank": 3,
+    "evolution": "▼ 3"
+  },
+  {
+    "name": "Dj Hamida",
+    "category": "electronic",
+    "score": 25.58,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/e38bda642dd3fce4e4c183e4bfd832ab/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/404672",
+      "spotify": "https://open.spotify.com/search/Dj%20Hamida",
+      "anghami": "https://play.anghami.com/search/Dj%20Hamida"
+    },
+    "metrics": {
+      "deezer_fans": 682693,
+      "youtube_views": 303747612,
+      "deezer_albums": 100
+    },
+    "rank": 7,
+    "previous_rank": 9,
+    "evolution": "▲ 2"
   },
   {
     "name": "Anas Abou Ras",
     "category": "pop",
-    "score": 20.76,
+    "score": 24.01,
     "artist_image": "",
     "links": {
       "deezer": "",
@@ -125,17 +144,17 @@
     },
     "metrics": {
       "deezer_fans": 0,
-      "youtube_views": 8169830,
+      "youtube_views": 8191596,
       "deezer_albums": 0
     },
-    "rank": 7,
-    "previous_rank": 16,
-    "evolution": "▲ 9"
+    "rank": 8,
+    "previous_rank": 7,
+    "evolution": "▼ 1"
   },
   {
     "name": "Wegz",
     "category": "rap",
-    "score": 20.32,
+    "score": 17.47,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/c69092092d360f7cbeefb65b84eb7763/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/58888922",
@@ -143,37 +162,18 @@
       "anghami": "https://play.anghami.com/search/Wegz"
     },
     "metrics": {
-      "deezer_fans": 378275,
-      "youtube_views": 540141853,
-      "deezer_albums": 9
-    },
-    "rank": 8,
-    "previous_rank": 3,
-    "evolution": "▼ 5"
-  },
-  {
-    "name": "Dj Hamida",
-    "category": "electronic",
-    "score": 20.28,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/e38bda642dd3fce4e4c183e4bfd832ab/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/404672",
-      "spotify": "https://open.spotify.com/search/Dj%20Hamida",
-      "anghami": "https://play.anghami.com/search/Dj%20Hamida"
-    },
-    "metrics": {
-      "deezer_fans": 682357,
-      "youtube_views": 303613209,
-      "deezer_albums": 100
+      "deezer_fans": 378308,
+      "youtube_views": 245376516,
+      "deezer_albums": 10
     },
     "rank": 9,
-    "previous_rank": 2,
-    "evolution": "▼ 7"
+    "previous_rank": 8,
+    "evolution": "▼ 1"
   },
   {
     "name": "Hajar Bou Azzouz",
     "category": "pop",
-    "score": 14.27,
+    "score": 16.47,
     "artist_image": "",
     "links": {
       "deezer": "",
@@ -182,55 +182,17 @@
     },
     "metrics": {
       "deezer_fans": 0,
-      "youtube_views": 3882263,
+      "youtube_views": 3889024,
       "deezer_albums": 0
     },
     "rank": 10,
-    "previous_rank": 17,
-    "evolution": "▲ 7"
-  },
-  {
-    "name": "Dystinct",
-    "category": "rap",
-    "score": 12.84,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/1d94ff261ce4931020ae8087e7557993/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/10807780",
-      "spotify": "https://open.spotify.com/search/Dystinct",
-      "anghami": "https://play.anghami.com/search/Dystinct"
-    },
-    "metrics": {
-      "deezer_fans": 256741,
-      "youtube_views": 323653352,
-      "deezer_albums": 78
-    },
-    "rank": 11,
-    "previous_rank": 7,
-    "evolution": "▼ 4"
-  },
-  {
-    "name": "ElGrandeToto",
-    "category": "rap",
-    "score": 11.99,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/dae5e8616f907599e3d0be7b04131ac1/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/52463032",
-      "spotify": "https://open.spotify.com/search/ElGrandeToto",
-      "anghami": "https://play.anghami.com/search/ElGrandeToto"
-    },
-    "metrics": {
-      "deezer_fans": 573057,
-      "youtube_views": 46696662,
-      "deezer_albums": 116
-    },
-    "rank": 12,
-    "previous_rank": 4,
-    "evolution": "▼ 8"
+    "previous_rank": 10,
+    "evolution": "="
   },
   {
     "name": "Samira Said",
     "category": "pop",
-    "score": 11.52,
+    "score": 15.19,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/84a1f7dc3b9de6bf5802abfece63f79b/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/16450",
@@ -238,56 +200,37 @@
       "anghami": "https://play.anghami.com/search/Samira%20Said"
     },
     "metrics": {
-      "deezer_fans": 391525,
-      "youtube_views": 166618667,
+      "deezer_fans": 391541,
+      "youtube_views": 184872557,
       "deezer_albums": 17
     },
-    "rank": 13,
-    "previous_rank": 8,
-    "evolution": "▼ 5"
+    "rank": 11,
+    "previous_rank": 13,
+    "evolution": "▲ 2"
   },
   {
-    "name": "RedOne",
-    "category": "pop",
-    "score": 11.09,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/d7773aea52d6037175b3c133559ccc71/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/1676038",
-      "spotify": "https://open.spotify.com/search/RedOne",
-      "anghami": "https://play.anghami.com/search/RedOne"
-    },
-    "metrics": {
-      "deezer_fans": 69407,
-      "youtube_views": 386418273,
-      "deezer_albums": 40
-    },
-    "rank": 14,
-    "previous_rank": 12,
-    "evolution": "▼ 2"
-  },
-  {
-    "name": "Lbenj",
+    "name": "ElGrandeToto",
     "category": "rap",
-    "score": 10.3,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c4225d76be9080eccd1c6e0f88935dd7/250x250-000000-80-0-0.jpg",
+    "score": 15.08,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/dae5e8616f907599e3d0be7b04131ac1/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/12853731",
-      "spotify": "https://open.spotify.com/search/Lbenj",
-      "anghami": "https://play.anghami.com/search/Lbenj"
+      "deezer": "https://www.deezer.com/artist/52463032",
+      "spotify": "https://open.spotify.com/search/ElGrandeToto",
+      "anghami": "https://play.anghami.com/search/ElGrandeToto"
     },
     "metrics": {
-      "deezer_fans": 148500,
-      "youtube_views": 300158634,
-      "deezer_albums": 67
+      "deezer_fans": 573397,
+      "youtube_views": 100943693,
+      "deezer_albums": 116
     },
-    "rank": 15,
-    "previous_rank": 11,
-    "evolution": "▼ 4"
+    "rank": 12,
+    "previous_rank": 12,
+    "evolution": "="
   },
   {
     "name": "Mehdi Mozayine",
     "category": "pop",
-    "score": 8.14,
+    "score": 12.78,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/76c17eefc3b4db330c416fab80e46132/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/7882788",
@@ -295,37 +238,75 @@
       "anghami": "https://play.anghami.com/search/Mehdi%20Mozayine"
     },
     "metrics": {
-      "deezer_fans": 84600,
-      "youtube_views": 257248728,
+      "deezer_fans": 84621,
+      "youtube_views": 259867699,
       "deezer_albums": 25
     },
-    "rank": 16,
-    "previous_rank": 21,
-    "evolution": "▲ 5"
+    "rank": 13,
+    "previous_rank": 16,
+    "evolution": "▲ 3"
   },
   {
-    "name": "Dizzy DROS",
+    "name": "Lbenj",
     "category": "rap",
-    "score": 7.13,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/49fbeefc65edca342ad088ec08740bc3/250x250-000000-80-0-0.jpg",
+    "score": 12.14,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c4225d76be9080eccd1c6e0f88935dd7/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/5361605",
-      "spotify": "https://open.spotify.com/search/Dizzy%20DROS",
-      "anghami": "https://play.anghami.com/search/Dizzy%20DROS"
+      "deezer": "https://www.deezer.com/artist/12853731",
+      "spotify": "https://open.spotify.com/search/Lbenj",
+      "anghami": "https://play.anghami.com/search/Lbenj"
     },
     "metrics": {
-      "deezer_fans": 206176,
-      "youtube_views": 127895925,
-      "deezer_albums": 29
+      "deezer_fans": 148528,
+      "youtube_views": 218648432,
+      "deezer_albums": 68
     },
-    "rank": 17,
-    "previous_rank": 13,
-    "evolution": "▼ 4"
+    "rank": 14,
+    "previous_rank": 15,
+    "evolution": "▲ 1"
+  },
+  {
+    "name": "Saad Lamjarred",
+    "category": "pop",
+    "score": 11.53,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/9b810d078ffa8e9121190099bd6d5368/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/4042249",
+      "spotify": "https://open.spotify.com/search/Saad%20Lamjarred",
+      "anghami": "https://play.anghami.com/search/Saad%20Lamjarred"
+    },
+    "metrics": {
+      "deezer_fans": 505410,
+      "youtube_views": 46589147,
+      "deezer_albums": 48
+    },
+    "rank": 15,
+    "previous_rank": 1,
+    "evolution": "▼ 14"
+  },
+  {
+    "name": "RedOne",
+    "category": "pop",
+    "score": 10.95,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/d7773aea52d6037175b3c133559ccc71/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/1676038",
+      "spotify": "https://open.spotify.com/search/RedOne",
+      "anghami": "https://play.anghami.com/search/RedOne"
+    },
+    "metrics": {
+      "deezer_fans": 69425,
+      "youtube_views": 222280831,
+      "deezer_albums": 40
+    },
+    "rank": 16,
+    "previous_rank": 14,
+    "evolution": "▼ 2"
   },
   {
     "name": "Manal",
     "category": "pop",
-    "score": 7.11,
+    "score": 10.77,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/5a768bc3b27df7178feca760f32247fd/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/451940",
@@ -333,113 +314,18 @@
       "anghami": "https://play.anghami.com/search/Manal"
     },
     "metrics": {
-      "deezer_fans": 96828,
-      "youtube_views": 206951834,
-      "deezer_albums": 33
-    },
-    "rank": 18,
-    "previous_rank": 26,
-    "evolution": "▲ 8"
-  },
-  {
-    "name": "Draganov",
-    "category": "rap",
-    "score": 6.62,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/f23fc224ebd2856d8dbbbd70b3d14694/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/14635923",
-      "spotify": "https://open.spotify.com/search/Draganov",
-      "anghami": "https://play.anghami.com/search/Draganov"
-    },
-    "metrics": {
-      "deezer_fans": 172207,
-      "youtube_views": 132631952,
+      "deezer_fans": 96882,
+      "youtube_views": 207501852,
       "deezer_albums": 38
     },
-    "rank": 19,
-    "previous_rank": 19,
-    "evolution": "="
-  },
-  {
-    "name": "Muslim",
-    "category": "rap",
-    "score": 6.27,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/66b997f5cd5bc5e9f5762955b905d699/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/341109",
-      "spotify": "https://open.spotify.com/search/Muslim",
-      "anghami": "https://play.anghami.com/search/Muslim"
-    },
-    "metrics": {
-      "deezer_fans": 223786,
-      "youtube_views": 79965030,
-      "deezer_albums": 45
-    },
-    "rank": 20,
-    "previous_rank": 9,
-    "evolution": "▼ 11"
-  },
-  {
-    "name": "7liwa",
-    "category": "rap",
-    "score": 6.18,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/802a07176ad7b924fef5ef89480fcdca/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/10960696",
-      "spotify": "https://open.spotify.com/search/7liwa",
-      "anghami": "https://play.anghami.com/search/7liwa"
-    },
-    "metrics": {
-      "deezer_fans": 185587,
-      "youtube_views": 104877874,
-      "deezer_albums": 36
-    },
-    "rank": 21,
+    "rank": 17,
     "previous_rank": 18,
-    "evolution": "▼ 3"
-  },
-  {
-    "name": "Douzi",
-    "category": "traditional",
-    "score": 4.89,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/8d9638098ec6d9342fcf75036f5dcbab/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/1211141",
-      "spotify": "https://open.spotify.com/search/Douzi",
-      "anghami": "https://play.anghami.com/search/Douzi"
-    },
-    "metrics": {
-      "deezer_fans": 244982,
-      "youtube_views": 9264397,
-      "deezer_albums": 47
-    },
-    "rank": 22,
-    "previous_rank": 14,
-    "evolution": "▼ 8"
-  },
-  {
-    "name": "Don Bigg",
-    "category": "rap",
-    "score": 4.35,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/8eada9baade53a334a1466850d2baec9/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/342437",
-      "spotify": "https://open.spotify.com/search/Don%20Bigg",
-      "anghami": "https://play.anghami.com/search/Don%20Bigg"
-    },
-    "metrics": {
-      "deezer_fans": 130610,
-      "youtube_views": 71904888,
-      "deezer_albums": 28
-    },
-    "rank": 23,
-    "previous_rank": 25,
-    "evolution": "▲ 2"
+    "evolution": "▲ 1"
   },
   {
     "name": "Asma Lmnawar",
     "category": "pop",
-    "score": 4.17,
+    "score": 9.26,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/6d25b648c987556af4b591673cb15ede/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/100473",
@@ -447,37 +333,37 @@
       "anghami": "https://play.anghami.com/search/Asma%20Lmnawar"
     },
     "metrics": {
-      "deezer_fans": 96303,
-      "youtube_views": 89102784,
+      "deezer_fans": 96320,
+      "youtube_views": 171884770,
       "deezer_albums": 14
     },
-    "rank": 24,
-    "previous_rank": 27,
-    "evolution": "▲ 3"
+    "rank": 18,
+    "previous_rank": 24,
+    "evolution": "▲ 6"
   },
   {
-    "name": "Shayfeen",
+    "name": "Dizzy DROS",
     "category": "rap",
-    "score": 3.9,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c75d84e3abd20e35bd04c38bb3a69f3d/250x250-000000-80-0-0.jpg",
+    "score": 8.83,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/49fbeefc65edca342ad088ec08740bc3/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/9841534",
-      "spotify": "https://open.spotify.com/search/Shayfeen",
-      "anghami": "https://play.anghami.com/search/Shayfeen"
+      "deezer": "https://www.deezer.com/artist/5361605",
+      "spotify": "https://open.spotify.com/search/Dizzy%20DROS",
+      "anghami": "https://play.anghami.com/search/Dizzy%20DROS"
     },
     "metrics": {
-      "deezer_fans": 154185,
-      "youtube_views": 36715448,
-      "deezer_albums": 15
+      "deezer_fans": 206241,
+      "youtube_views": 115022812,
+      "deezer_albums": 29
     },
-    "rank": 25,
-    "previous_rank": 24,
-    "evolution": "▼ 1"
+    "rank": 19,
+    "previous_rank": 17,
+    "evolution": "▼ 2"
   },
   {
     "name": "Fnaire",
     "category": "traditional",
-    "score": 3.46,
+    "score": 8.62,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/96aa9f8b6c24515247323ca1557950bf/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/2469601",
@@ -485,37 +371,170 @@
       "anghami": "https://play.anghami.com/search/Fnaire"
     },
     "metrics": {
-      "deezer_fans": 93866,
-      "youtube_views": 62915756,
+      "deezer_fans": 93870,
+      "youtube_views": 157790080,
       "deezer_albums": 0
     },
-    "rank": 26,
-    "previous_rank": 23,
-    "evolution": "▼ 3"
+    "rank": 20,
+    "previous_rank": 26,
+    "evolution": "▲ 6"
   },
   {
-    "name": "Ihab Amir",
-    "category": "pop",
-    "score": 2.6,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/147aa1175be984147e739373da750871/250x250-000000-80-0-0.jpg",
+    "name": "Draganov",
+    "category": "rap",
+    "score": 8.41,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/f23fc224ebd2856d8dbbbd70b3d14694/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/10372222",
-      "spotify": "https://open.spotify.com/search/Ihab%20Amir",
-      "anghami": "https://play.anghami.com/search/Ihab%20Amir"
+      "deezer": "https://www.deezer.com/artist/14635923",
+      "spotify": "https://open.spotify.com/search/Draganov",
+      "anghami": "https://play.anghami.com/search/Draganov"
     },
     "metrics": {
-      "deezer_fans": 60438,
-      "youtube_views": 52276039,
-      "deezer_albums": 21
+      "deezer_fans": 172371,
+      "youtube_views": 119876974,
+      "deezer_albums": 39
+    },
+    "rank": 21,
+    "previous_rank": 19,
+    "evolution": "▼ 2"
+  },
+  {
+    "name": "7liwa",
+    "category": "rap",
+    "score": 7.23,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/802a07176ad7b924fef5ef89480fcdca/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/10960696",
+      "spotify": "https://open.spotify.com/search/7liwa",
+      "anghami": "https://play.anghami.com/search/7liwa"
+    },
+    "metrics": {
+      "deezer_fans": 185642,
+      "youtube_views": 86155035,
+      "deezer_albums": 31
+    },
+    "rank": 22,
+    "previous_rank": 21,
+    "evolution": "▼ 1"
+  },
+  {
+    "name": "Hindi Zahra",
+    "category": "traditional",
+    "score": 6.52,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/18f936f58d1c70678905db7e689db4f8/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/298133",
+      "spotify": "https://open.spotify.com/search/Hindi%20Zahra",
+      "anghami": "https://play.anghami.com/search/Hindi%20Zahra"
+    },
+    "metrics": {
+      "deezer_fans": 128983,
+      "youtube_views": 93698095,
+      "deezer_albums": 10
+    },
+    "rank": 23,
+    "previous_rank": 29,
+    "evolution": "▲ 6"
+  },
+  {
+    "name": "Don Bigg",
+    "category": "rap",
+    "score": 5.63,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/8eada9baade53a334a1466850d2baec9/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/342437",
+      "spotify": "https://open.spotify.com/search/Don%20Bigg",
+      "anghami": "https://play.anghami.com/search/Don%20Bigg"
+    },
+    "metrics": {
+      "deezer_fans": 130631,
+      "youtube_views": 71970100,
+      "deezer_albums": 29
+    },
+    "rank": 24,
+    "previous_rank": 23,
+    "evolution": "▼ 1"
+  },
+  {
+    "name": "Houssam El Marrakchi",
+    "category": "traditional",
+    "score": 5.34,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/e289eb483cb52be60a62ed1880f28804/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/7035937",
+      "spotify": "https://open.spotify.com/search/Houssam%20El%20Marrakchi",
+      "anghami": "https://play.anghami.com/search/Houssam%20El%20Marrakchi"
+    },
+    "metrics": {
+      "deezer_fans": 54997,
+      "youtube_views": 95948124,
+      "deezer_albums": 119
+    },
+    "rank": 25,
+    "previous_rank": 42,
+    "evolution": "▲ 17"
+  },
+  {
+    "name": "Douzi",
+    "category": "traditional",
+    "score": 4.99,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/8d9638098ec6d9342fcf75036f5dcbab/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/1211141",
+      "spotify": "https://open.spotify.com/search/Douzi",
+      "anghami": "https://play.anghami.com/search/Douzi"
+    },
+    "metrics": {
+      "deezer_fans": 245019,
+      "youtube_views": 7880469,
+      "deezer_albums": 48
+    },
+    "rank": 26,
+    "previous_rank": 22,
+    "evolution": "▼ 4"
+  },
+  {
+    "name": "Muslim",
+    "category": "rap",
+    "score": 4.43,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/66b997f5cd5bc5e9f5762955b905d699/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/341109",
+      "spotify": "https://open.spotify.com/search/Muslim",
+      "anghami": "https://play.anghami.com/search/Muslim"
+    },
+    "metrics": {
+      "deezer_fans": 223824,
+      "youtube_views": 4204904,
+      "deezer_albums": 45
     },
     "rank": 27,
-    "previous_rank": 29,
-    "evolution": "▲ 2"
+    "previous_rank": 20,
+    "evolution": "▼ 7"
+  },
+  {
+    "name": "Shayfeen",
+    "category": "rap",
+    "score": 3.96,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c75d84e3abd20e35bd04c38bb3a69f3d/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/9841534",
+      "spotify": "https://open.spotify.com/search/Shayfeen",
+      "anghami": "https://play.anghami.com/search/Shayfeen"
+    },
+    "metrics": {
+      "deezer_fans": 154193,
+      "youtube_views": 23112846,
+      "deezer_albums": 15
+    },
+    "rank": 28,
+    "previous_rank": 25,
+    "evolution": "▼ 3"
   },
   {
     "name": "Freeklane",
     "category": "traditional",
-    "score": 2.58,
+    "score": 3.92,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/7e50a492b5c1b2ba1a5758c7fc174fb3/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/7245022",
@@ -524,55 +543,36 @@
     },
     "metrics": {
       "deezer_fans": 22057,
-      "youtube_views": 73251021,
+      "youtube_views": 73321739,
       "deezer_albums": 2
-    },
-    "rank": 28,
-    "previous_rank": 32,
-    "evolution": "▲ 4"
-  },
-  {
-    "name": "Hindi Zahra",
-    "category": "traditional",
-    "score": 2.55,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/18f936f58d1c70678905db7e689db4f8/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/298133",
-      "spotify": "https://open.spotify.com/search/Hindi%20Zahra",
-      "anghami": "https://play.anghami.com/search/Hindi%20Zahra"
-    },
-    "metrics": {
-      "deezer_fans": 128922,
-      "youtube_views": 3341707,
-      "deezer_albums": 10
     },
     "rank": 29,
     "previous_rank": 28,
     "evolution": "▼ 1"
   },
   {
-    "name": "Ayed",
-    "category": "rap",
-    "score": 2.46,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/d894a4bc590d15c7ec9d48c4c2e0b8e9/250x250-000000-80-0-0.jpg",
+    "name": "Ihab Amir",
+    "category": "pop",
+    "score": 3.79,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/147aa1175be984147e739373da750871/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/10826680",
-      "spotify": "https://open.spotify.com/search/Ayed",
-      "anghami": "https://play.anghami.com/search/Ayed"
+      "deezer": "https://www.deezer.com/artist/10372222",
+      "spotify": "https://open.spotify.com/search/Ihab%20Amir",
+      "anghami": "https://play.anghami.com/search/Ihab%20Amir"
     },
     "metrics": {
-      "deezer_fans": 130179,
-      "youtube_views": 27495,
-      "deezer_albums": 62
+      "deezer_fans": 60441,
+      "youtube_views": 58013228,
+      "deezer_albums": 21
     },
     "rank": 30,
-    "previous_rank": 20,
-    "evolution": "▼ 10"
+    "previous_rank": 27,
+    "evolution": "▼ 3"
   },
   {
     "name": "Khtek",
     "category": "rap",
-    "score": 2.39,
+    "score": 3.35,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/d3d7757c8898823531dbc9b654f4c472/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/83068022",
@@ -580,8 +580,8 @@
       "anghami": "https://play.anghami.com/search/Khtek"
     },
     "metrics": {
-      "deezer_fans": 46062,
-      "youtube_views": 53190713,
+      "deezer_fans": 46066,
+      "youtube_views": 53252657,
       "deezer_albums": 12
     },
     "rank": 31,
@@ -589,28 +589,9 @@
     "evolution": "="
   },
   {
-    "name": "Issam",
-    "category": "rap",
-    "score": 1.98,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/bf3e72eb9e894e2fb37f2a65a9369e67/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/342125",
-      "spotify": "https://open.spotify.com/search/Issam",
-      "anghami": "https://play.anghami.com/search/Issam"
-    },
-    "metrics": {
-      "deezer_fans": 61677,
-      "youtube_views": 27858728,
-      "deezer_albums": 20
-    },
-    "rank": 32,
-    "previous_rank": 30,
-    "evolution": "▼ 2"
-  },
-  {
     "name": "Latifa Raafat",
     "category": "traditional",
-    "score": 1.91,
+    "score": 2.85,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/f9e38bf0efb9b95730b87a34ae8ef46c/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/1059664",
@@ -618,132 +599,56 @@
       "anghami": "https://play.anghami.com/search/Latifa%20Raafat"
     },
     "metrics": {
-      "deezer_fans": 6060,
-      "youtube_views": 48231150,
+      "deezer_fans": 6061,
+      "youtube_views": 48314737,
       "deezer_albums": 12
     },
-    "rank": 33,
-    "previous_rank": 38,
-    "evolution": "▲ 5"
+    "rank": 32,
+    "previous_rank": 33,
+    "evolution": "▲ 1"
   },
   {
-    "name": "Hajja Hamdaouia",
-    "category": "traditional",
-    "score": 1.89,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/ee3adec4f7f7e708c5496ba0bbd77fc4/250x250-000000-80-0-0.jpg",
+    "name": "Ayed",
+    "category": "rap",
+    "score": 2.82,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/d894a4bc590d15c7ec9d48c4c2e0b8e9/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/4279072",
-      "spotify": "https://open.spotify.com/search/Hajja%20Hamdaouia",
-      "anghami": "https://play.anghami.com/search/Hajja%20Hamdaouia"
+      "deezer": "https://www.deezer.com/artist/10826680",
+      "spotify": "https://open.spotify.com/search/Ayed",
+      "anghami": "https://play.anghami.com/search/Ayed"
     },
     "metrics": {
-      "deezer_fans": 720,
-      "youtube_views": 23854937,
-      "deezer_albums": 1
+      "deezer_fans": 130194,
+      "youtube_views": 7295661,
+      "deezer_albums": 62
+    },
+    "rank": 33,
+    "previous_rank": 30,
+    "evolution": "▼ 3"
+  },
+  {
+    "name": "Issam",
+    "category": "rap",
+    "score": 2.8,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/bf3e72eb9e894e2fb37f2a65a9369e67/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/342125",
+      "spotify": "https://open.spotify.com/search/Issam",
+      "anghami": "https://play.anghami.com/search/Issam"
+    },
+    "metrics": {
+      "deezer_fans": 61702,
+      "youtube_views": 34850022,
+      "deezer_albums": 20
     },
     "rank": 34,
-    "previous_rank": 50,
-    "evolution": "▲ 16"
-  },
-  {
-    "name": "Abdelhadi Belkhayat",
-    "category": "traditional",
-    "score": 1.75,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/0b0483abcd0cceb4cc102b8b5c4afa90/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/1217953",
-      "spotify": "https://open.spotify.com/search/Abdelhadi%20Belkhayat",
-      "anghami": "https://play.anghami.com/search/Abdelhadi%20Belkhayat"
-    },
-    "metrics": {
-      "deezer_fans": 3088,
-      "youtube_views": 37452820,
-      "deezer_albums": 49
-    },
-    "rank": 35,
-    "previous_rank": 41,
-    "evolution": "▲ 6"
-  },
-  {
-    "name": "Aziz Maraka",
-    "category": "pop",
-    "score": 1.71,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/ea5211bda688bcd092ff0b15ec06c42c/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/1249413",
-      "spotify": "https://open.spotify.com/search/Aziz%20Maraka",
-      "anghami": "https://play.anghami.com/search/Aziz%20Maraka"
-    },
-    "metrics": {
-      "deezer_fans": 22293,
-      "youtube_views": 41158031,
-      "deezer_albums": 56
-    },
-    "rank": 36,
-    "previous_rank": 34,
+    "previous_rank": 32,
     "evolution": "▼ 2"
-  },
-  {
-    "name": "Hamid El Kasri",
-    "category": "traditional",
-    "score": 1.66,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/5a8bd2b2e97602a8ed9963c915008d55/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/874905",
-      "spotify": "https://open.spotify.com/search/Hamid%20El%20Kasri",
-      "anghami": "https://play.anghami.com/search/Hamid%20El%20Kasri"
-    },
-    "metrics": {
-      "deezer_fans": 6291,
-      "youtube_views": 40290861,
-      "deezer_albums": 16
-    },
-    "rank": 37,
-    "previous_rank": 40,
-    "evolution": "▲ 3"
-  },
-  {
-    "name": "Bilal Hassani",
-    "category": "pop",
-    "score": 1.6,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/f7058e5d355b63e3f7e1d65f3726be7f/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/11523925",
-      "spotify": "https://open.spotify.com/search/Bilal%20Hassani",
-      "anghami": "https://play.anghami.com/search/Bilal%20Hassani"
-    },
-    "metrics": {
-      "deezer_fans": 47112,
-      "youtube_views": 23009263,
-      "deezer_albums": 47
-    },
-    "rank": 38,
-    "previous_rank": 33,
-    "evolution": "▼ 5"
-  },
-  {
-    "name": "Nass El Ghiwane",
-    "category": "traditional",
-    "score": 1.58,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/34d90c560b3f9a3b369dc9131a059eaf/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/172264",
-      "spotify": "https://open.spotify.com/search/Nass%20El%20Ghiwane",
-      "anghami": "https://play.anghami.com/search/Nass%20El%20Ghiwane"
-    },
-    "metrics": {
-      "deezer_fans": 28145,
-      "youtube_views": 33623559,
-      "deezer_albums": 85
-    },
-    "rank": 39,
-    "previous_rank": 35,
-    "evolution": "▼ 4"
   },
   {
     "name": "Abdelaziz Stati",
     "category": "traditional",
-    "score": 1.46,
+    "score": 2.57,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/7d2dbd2488e0dc40eb306c5ebbc49d93/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/5826886",
@@ -751,151 +656,37 @@
       "anghami": "https://play.anghami.com/search/Abdelaziz%20Stati"
     },
     "metrics": {
-      "deezer_fans": 5125,
-      "youtube_views": 33039871,
+      "deezer_fans": 5130,
+      "youtube_views": 41861147,
       "deezer_albums": 125
     },
-    "rank": 40,
-    "previous_rank": 39,
-    "evolution": "▼ 1"
+    "rank": 35,
+    "previous_rank": 40,
+    "evolution": "▲ 5"
   },
   {
-    "name": "Jil Jilala",
+    "name": "Abdelhadi Belkhayat",
     "category": "traditional",
-    "score": 1.4,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/64d19ad74bf174d41aef028a12e90afa/250x250-000000-80-0-0.jpg",
+    "score": 2.52,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/0b0483abcd0cceb4cc102b8b5c4afa90/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "https://www.deezer.com/artist/1223125",
-      "spotify": "https://open.spotify.com/search/Jil%20Jilala",
-      "anghami": "https://play.anghami.com/search/Jil%20Jilala"
+      "deezer": "https://www.deezer.com/artist/1217953",
+      "spotify": "https://open.spotify.com/search/Abdelhadi%20Belkhayat",
+      "anghami": "https://play.anghami.com/search/Abdelhadi%20Belkhayat"
     },
     "metrics": {
-      "deezer_fans": 5893,
-      "youtube_views": 31733017,
-      "deezer_albums": 149
+      "deezer_fans": 3089,
+      "youtube_views": 37528514,
+      "deezer_albums": 49
     },
-    "rank": 41,
-    "previous_rank": 43,
-    "evolution": "▲ 2"
-  },
-  {
-    "name": "Houssam El Marrakchi",
-    "category": "traditional",
-    "score": 1.28,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/e289eb483cb52be60a62ed1880f28804/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/7035937",
-      "spotify": "https://open.spotify.com/search/Houssam%20El%20Marrakchi",
-      "anghami": "https://play.anghami.com/search/Houssam%20El%20Marrakchi"
-    },
-    "metrics": {
-      "deezer_fans": 54986,
-      "youtube_views": 6926251,
-      "deezer_albums": 118
-    },
-    "rank": 42,
-    "previous_rank": 10,
-    "evolution": "▼ 32"
-  },
-  {
-    "name": "Oum",
-    "category": "traditional",
-    "score": 1.26,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/7399d5192ac0599112e305e15adc91ac/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/342453",
-      "spotify": "https://open.spotify.com/search/Oum",
-      "anghami": "https://play.anghami.com/search/Oum"
-    },
-    "metrics": {
-      "deezer_fans": 37536,
-      "youtube_views": 16831140,
-      "deezer_albums": 16
-    },
-    "rank": 43,
-    "previous_rank": 37,
-    "evolution": "▼ 6"
-  },
-  {
-    "name": "Naima Samih",
-    "category": "traditional",
-    "score": 1.19,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/11f1ce244b0570930b251f8b5cf4e6c2/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/1349383",
-      "spotify": "https://open.spotify.com/search/Naima%20Samih",
-      "anghami": "https://play.anghami.com/search/Naima%20Samih"
-    },
-    "metrics": {
-      "deezer_fans": 2211,
-      "youtube_views": 19625502,
-      "deezer_albums": 15
-    },
-    "rank": 44,
-    "previous_rank": 53,
-    "evolution": "▲ 9"
-  },
-  {
-    "name": "Gnawa Diffusion",
-    "category": "traditional",
-    "score": 1.08,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/538ec046787398e8da3fd62a6f29d457/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/14267",
-      "spotify": "https://open.spotify.com/search/Gnawa%20Diffusion",
-      "anghami": "https://play.anghami.com/search/Gnawa%20Diffusion"
-    },
-    "metrics": {
-      "deezer_fans": 40812,
-      "youtube_views": 8750105,
-      "deezer_albums": 4
-    },
-    "rank": 45,
-    "previous_rank": 36,
-    "evolution": "▼ 9"
-  },
-  {
-    "name": "Omar Sayed",
-    "category": "traditional",
-    "score": 0.92,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/6b9d83ba113e851123cf3590448e52b0/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/5810214",
-      "spotify": "https://open.spotify.com/search/Omar%20Sayed",
-      "anghami": "https://play.anghami.com/search/Omar%20Sayed"
-    },
-    "metrics": {
-      "deezer_fans": 1555,
-      "youtube_views": 11478558,
-      "deezer_albums": 37
-    },
-    "rank": 46,
-    "previous_rank": 48,
-    "evolution": "▲ 2"
-  },
-  {
-    "name": "Mobydick",
-    "category": "rap",
-    "score": 0.91,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/645cd417def96b94009c112cc520cc26/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/66457",
-      "spotify": "https://open.spotify.com/search/Mobydick",
-      "anghami": "https://play.anghami.com/search/Mobydick"
-    },
-    "metrics": {
-      "deezer_fans": 6519,
-      "youtube_views": 17423818,
-      "deezer_albums": 74
-    },
-    "rank": 47,
-    "previous_rank": 46,
+    "rank": 36,
+    "previous_rank": 35,
     "evolution": "▼ 1"
   },
   {
     "name": "Raïss El Mekki",
     "category": "traditional",
-    "score": 0.82,
+    "score": 2.5,
     "artist_image": "",
     "links": {
       "deezer": "",
@@ -904,17 +695,226 @@
     },
     "metrics": {
       "deezer_fans": 0,
-      "youtube_views": 13000,
+      "youtube_views": 91119,
       "deezer_albums": 0
     },
-    "rank": 48,
-    "previous_rank": 42,
+    "rank": 37,
+    "previous_rank": 48,
+    "evolution": "▲ 11"
+  },
+  {
+    "name": "Hamid El Kasri",
+    "category": "traditional",
+    "score": 2.45,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/5a8bd2b2e97602a8ed9963c915008d55/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/874905",
+      "spotify": "https://open.spotify.com/search/Hamid%20El%20Kasri",
+      "anghami": "https://play.anghami.com/search/Hamid%20El%20Kasri"
+    },
+    "metrics": {
+      "deezer_fans": 6304,
+      "youtube_views": 40453614,
+      "deezer_albums": 16
+    },
+    "rank": 38,
+    "previous_rank": 37,
+    "evolution": "▼ 1"
+  },
+  {
+    "name": "Hicham Mchbal",
+    "category": "traditional",
+    "score": 2.43,
+    "artist_image": "",
+    "links": {
+      "deezer": "",
+      "spotify": "https://open.spotify.com/search/Hicham%20Mchbal",
+      "anghami": "https://play.anghami.com/search/Hicham%20Mchbal"
+    },
+    "metrics": {
+      "deezer_fans": 0,
+      "youtube_views": 86376,
+      "deezer_albums": 0
+    },
+    "rank": 39,
+    "previous_rank": 64,
+    "evolution": "▲ 25"
+  },
+  {
+    "name": "Aziz Maraka",
+    "category": "pop",
+    "score": 2.4,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/ea5211bda688bcd092ff0b15ec06c42c/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/1249413",
+      "spotify": "https://open.spotify.com/search/Aziz%20Maraka",
+      "anghami": "https://play.anghami.com/search/Aziz%20Maraka"
+    },
+    "metrics": {
+      "deezer_fans": 22300,
+      "youtube_views": 39453320,
+      "deezer_albums": 56
+    },
+    "rank": 40,
+    "previous_rank": 36,
+    "evolution": "▼ 4"
+  },
+  {
+    "name": "Hajja Hamdaouia",
+    "category": "traditional",
+    "score": 2.32,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/ee3adec4f7f7e708c5496ba0bbd77fc4/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/4279072",
+      "spotify": "https://open.spotify.com/search/Hajja%20Hamdaouia",
+      "anghami": "https://play.anghami.com/search/Hajja%20Hamdaouia"
+    },
+    "metrics": {
+      "deezer_fans": 720,
+      "youtube_views": 21336939,
+      "deezer_albums": 1
+    },
+    "rank": 41,
+    "previous_rank": 34,
+    "evolution": "▼ 7"
+  },
+  {
+    "name": "Nass El Ghiwane",
+    "category": "traditional",
+    "score": 2.21,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/34d90c560b3f9a3b369dc9131a059eaf/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/172264",
+      "spotify": "https://open.spotify.com/search/Nass%20El%20Ghiwane",
+      "anghami": "https://play.anghami.com/search/Nass%20El%20Ghiwane"
+    },
+    "metrics": {
+      "deezer_fans": 28178,
+      "youtube_views": 33688894,
+      "deezer_albums": 85
+    },
+    "rank": 42,
+    "previous_rank": 39,
+    "evolution": "▼ 3"
+  },
+  {
+    "name": "Jil Jilala",
+    "category": "traditional",
+    "score": 2.03,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/64d19ad74bf174d41aef028a12e90afa/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/1223125",
+      "spotify": "https://open.spotify.com/search/Jil%20Jilala",
+      "anghami": "https://play.anghami.com/search/Jil%20Jilala"
+    },
+    "metrics": {
+      "deezer_fans": 5905,
+      "youtube_views": 31825771,
+      "deezer_albums": 149
+    },
+    "rank": 43,
+    "previous_rank": 41,
+    "evolution": "▼ 2"
+  },
+  {
+    "name": "Bilal Hassani",
+    "category": "pop",
+    "score": 2.02,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/f7058e5d355b63e3f7e1d65f3726be7f/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/11523925",
+      "spotify": "https://open.spotify.com/search/Bilal%20Hassani",
+      "anghami": "https://play.anghami.com/search/Bilal%20Hassani"
+    },
+    "metrics": {
+      "deezer_fans": 47193,
+      "youtube_views": 23023961,
+      "deezer_albums": 47
+    },
+    "rank": 44,
+    "previous_rank": 38,
     "evolution": "▼ 6"
+  },
+  {
+    "name": "Oum",
+    "category": "traditional",
+    "score": 1.58,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/7399d5192ac0599112e305e15adc91ac/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/342453",
+      "spotify": "https://open.spotify.com/search/Oum",
+      "anghami": "https://play.anghami.com/search/Oum"
+    },
+    "metrics": {
+      "deezer_fans": 37590,
+      "youtube_views": 16913155,
+      "deezer_albums": 16
+    },
+    "rank": 45,
+    "previous_rank": 43,
+    "evolution": "▼ 2"
+  },
+  {
+    "name": "Naima Samih",
+    "category": "traditional",
+    "score": 1.47,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/11f1ce244b0570930b251f8b5cf4e6c2/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/1349383",
+      "spotify": "https://open.spotify.com/search/Naima%20Samih",
+      "anghami": "https://play.anghami.com/search/Naima%20Samih"
+    },
+    "metrics": {
+      "deezer_fans": 2212,
+      "youtube_views": 17087228,
+      "deezer_albums": 15
+    },
+    "rank": 46,
+    "previous_rank": 44,
+    "evolution": "▼ 2"
+  },
+  {
+    "name": "Gnawa Diffusion",
+    "category": "traditional",
+    "score": 1.31,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/538ec046787398e8da3fd62a6f29d457/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/14267",
+      "spotify": "https://open.spotify.com/search/Gnawa%20Diffusion",
+      "anghami": "https://play.anghami.com/search/Gnawa%20Diffusion"
+    },
+    "metrics": {
+      "deezer_fans": 40840,
+      "youtube_views": 10050620,
+      "deezer_albums": 4
+    },
+    "rank": 47,
+    "previous_rank": 45,
+    "evolution": "▼ 2"
+  },
+  {
+    "name": "Mobydick",
+    "category": "rap",
+    "score": 1.27,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/645cd417def96b94009c112cc520cc26/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/66457",
+      "spotify": "https://open.spotify.com/search/Mobydick",
+      "anghami": "https://play.anghami.com/search/Mobydick"
+    },
+    "metrics": {
+      "deezer_fans": 6521,
+      "youtube_views": 17461398,
+      "deezer_albums": 74
+    },
+    "rank": 48,
+    "previous_rank": 47,
+    "evolution": "▼ 1"
   },
   {
     "name": "Maâlem Mahmoud Guinia",
     "category": "traditional",
-    "score": 0.78,
+    "score": 1.14,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/c2ea18877e43947a672444a87c5322c7/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/13141641",
@@ -923,7 +923,7 @@
     },
     "metrics": {
       "deezer_fans": 495,
-      "youtube_views": 4291271,
+      "youtube_views": 5791527,
       "deezer_albums": 1
     },
     "rank": 49,
@@ -933,7 +933,7 @@
   {
     "name": "Mustapha Oumguil",
     "category": "traditional",
-    "score": 0.75,
+    "score": 1.01,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/7e8b55659cc51e6203706712afc66e6c/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/4080365",
@@ -941,37 +941,18 @@
       "anghami": "https://play.anghami.com/search/Mustapha%20Oumguil"
     },
     "metrics": {
-      "deezer_fans": 3489,
-      "youtube_views": 11312019,
-      "deezer_albums": 50
+      "deezer_fans": 3491,
+      "youtube_views": 11483771,
+      "deezer_albums": 51
     },
     "rank": 50,
-    "previous_rank": 44,
-    "evolution": "▼ 6"
-  },
-  {
-    "name": "Karima Skalli",
-    "category": "traditional",
-    "score": 0.64,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c03c053eade303586a35e446bc3aa583/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/76081922",
-      "spotify": "https://open.spotify.com/search/Karima%20Skalli",
-      "anghami": "https://play.anghami.com/search/Karima%20Skalli"
-    },
-    "metrics": {
-      "deezer_fans": 25,
-      "youtube_views": 195412,
-      "deezer_albums": 7
-    },
-    "rank": 51,
-    "previous_rank": 54,
-    "evolution": "▲ 3"
+    "previous_rank": 50,
+    "evolution": "="
   },
   {
     "name": "Hoba Hoba Spirit",
     "category": "traditional",
-    "score": 0.6,
+    "score": 0.71,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/7fa2fd47ea1cf93c89390d49b3fccd22/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/668026",
@@ -979,18 +960,18 @@
       "anghami": "https://play.anghami.com/search/Hoba%20Hoba%20Spirit"
     },
     "metrics": {
-      "deezer_fans": 18379,
-      "youtube_views": 5433776,
+      "deezer_fans": 18388,
+      "youtube_views": 5442198,
       "deezer_albums": 12
     },
-    "rank": 52,
-    "previous_rank": 47,
-    "evolution": "▼ 5"
+    "rank": 51,
+    "previous_rank": 52,
+    "evolution": "▲ 1"
   },
   {
     "name": "Lamchaheb",
     "category": "traditional",
-    "score": 0.56,
+    "score": 0.69,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/d9b1f3b1584c2480d5c270f9d295c974/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/6734729",
@@ -999,55 +980,36 @@
     },
     "metrics": {
       "deezer_fans": 674,
-      "youtube_views": 2934173,
+      "youtube_views": 2996701,
       "deezer_albums": 3
     },
-    "rank": 53,
-    "previous_rank": 51,
-    "evolution": "▼ 2"
+    "rank": 52,
+    "previous_rank": 53,
+    "evolution": "▲ 1"
   },
   {
-    "name": "Ahmed Soultan",
-    "category": "pop",
-    "score": 0.52,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c1b3ce37d27d906c1dbc90e3d8d8dbd5/250x250-000000-80-0-0.jpg",
-    "links": {
-      "deezer": "https://www.deezer.com/artist/884190",
-      "spotify": "https://open.spotify.com/search/Ahmed%20Soultan",
-      "anghami": "https://play.anghami.com/search/Ahmed%20Soultan"
-    },
-    "metrics": {
-      "deezer_fans": 6770,
-      "youtube_views": 6961729,
-      "deezer_albums": 10
-    },
-    "rank": 54,
-    "previous_rank": 52,
-    "evolution": "▼ 2"
-  },
-  {
-    "name": "Abdelhadi El Harrak",
+    "name": "Najat Aatabou",
     "category": "traditional",
-    "score": 0.5,
-    "artist_image": "",
+    "score": 0.51,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/2f7decd4dfdd8fa62907a4a6caedf6e7/250x250-000000-80-0-0.jpg",
     "links": {
-      "deezer": "",
-      "spotify": "https://open.spotify.com/search/Abdelhadi%20El%20Harrak",
-      "anghami": "https://play.anghami.com/search/Abdelhadi%20El%20Harrak"
+      "deezer": "https://www.deezer.com/artist/1202696",
+      "spotify": "https://open.spotify.com/search/Najat%20Aatabou",
+      "anghami": "https://play.anghami.com/search/Najat%20Aatabou"
     },
     "metrics": {
-      "deezer_fans": 0,
-      "youtube_views": 4755,
-      "deezer_albums": 0
+      "deezer_fans": 4602,
+      "youtube_views": 4167473,
+      "deezer_albums": 18
     },
-    "rank": 55,
-    "previous_rank": 57,
-    "evolution": "▲ 2"
+    "rank": 53,
+    "previous_rank": 58,
+    "evolution": "▲ 5"
   },
   {
     "name": "Hassan El Fad",
     "category": "traditional",
-    "score": 0.35,
+    "score": 0.43,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/696d42f256bbee548223df458a3683bf/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/5383485",
@@ -1055,18 +1017,56 @@
       "anghami": "https://play.anghami.com/search/Hassan%20El%20Fad"
     },
     "metrics": {
-      "deezer_fans": 3359,
-      "youtube_views": 2958378,
+      "deezer_fans": 3361,
+      "youtube_views": 2970354,
       "deezer_albums": 259
     },
-    "rank": 56,
+    "rank": 54,
     "previous_rank": 56,
-    "evolution": "="
+    "evolution": "▲ 2"
+  },
+  {
+    "name": "Karima Skalli",
+    "category": "traditional",
+    "score": 0.35,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c03c053eade303586a35e446bc3aa583/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/76081922",
+      "spotify": "https://open.spotify.com/search/Karima%20Skalli",
+      "anghami": "https://play.anghami.com/search/Karima%20Skalli"
+    },
+    "metrics": {
+      "deezer_fans": 25,
+      "youtube_views": 44449,
+      "deezer_albums": 7
+    },
+    "rank": 55,
+    "previous_rank": 51,
+    "evolution": "▼ 4"
+  },
+  {
+    "name": "Omar Sayed",
+    "category": "traditional",
+    "score": 0.34,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/6b9d83ba113e851123cf3590448e52b0/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/5810214",
+      "spotify": "https://open.spotify.com/search/Omar%20Sayed",
+      "anghami": "https://play.anghami.com/search/Omar%20Sayed"
+    },
+    "metrics": {
+      "deezer_fans": 1556,
+      "youtube_views": 1444517,
+      "deezer_albums": 37
+    },
+    "rank": 56,
+    "previous_rank": 46,
+    "evolution": "▼ 10"
   },
   {
     "name": "Black Flamingo",
     "category": "electronic",
-    "score": 0.27,
+    "score": 0.31,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/77e8914c050e41c5e4382363a47083fe/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/255689612",
@@ -1075,36 +1075,55 @@
     },
     "metrics": {
       "deezer_fans": 5,
-      "youtube_views": 6854,
+      "youtube_views": 6856,
       "deezer_albums": 1
     },
     "rank": 57,
-    "previous_rank": 62,
-    "evolution": "▲ 5"
+    "previous_rank": 57,
+    "evolution": "="
   },
   {
-    "name": "Najat Aatabou",
+    "name": "Abdelhadi El Harrak",
     "category": "traditional",
-    "score": 0.25,
-    "artist_image": "https://cdn-images.dzcdn.net/images/artist/2f7decd4dfdd8fa62907a4a6caedf6e7/250x250-000000-80-0-0.jpg",
+    "score": 0.28,
+    "artist_image": "",
     "links": {
-      "deezer": "https://www.deezer.com/artist/1202696",
-      "spotify": "https://open.spotify.com/search/Najat%20Aatabou",
-      "anghami": "https://play.anghami.com/search/Najat%20Aatabou"
+      "deezer": "",
+      "spotify": "https://open.spotify.com/search/Abdelhadi%20El%20Harrak",
+      "anghami": "https://play.anghami.com/search/Abdelhadi%20El%20Harrak"
     },
     "metrics": {
-      "deezer_fans": 4591,
-      "youtube_views": 1518733,
-      "deezer_albums": 18
+      "deezer_fans": 0,
+      "youtube_views": 1186,
+      "deezer_albums": 0
     },
     "rank": 58,
     "previous_rank": 55,
     "evolution": "▼ 3"
   },
   {
+    "name": "Ahmed Soultan",
+    "category": "pop",
+    "score": 0.25,
+    "artist_image": "https://cdn-images.dzcdn.net/images/artist/c1b3ce37d27d906c1dbc90e3d8d8dbd5/250x250-000000-80-0-0.jpg",
+    "links": {
+      "deezer": "https://www.deezer.com/artist/884190",
+      "spotify": "https://open.spotify.com/search/Ahmed%20Soultan",
+      "anghami": "https://play.anghami.com/search/Ahmed%20Soultan"
+    },
+    "metrics": {
+      "deezer_fans": 6774,
+      "youtube_views": 787779,
+      "deezer_albums": 10
+    },
+    "rank": 59,
+    "previous_rank": 54,
+    "evolution": "▼ 5"
+  },
+  {
     "name": "Karim Ziad",
     "category": "traditional",
-    "score": 0.13,
+    "score": 0.12,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/73c1a85f7306e8b6472f52980b4d9135/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/162798",
@@ -1112,18 +1131,18 @@
       "anghami": "https://play.anghami.com/search/Karim%20Ziad"
     },
     "metrics": {
-      "deezer_fans": 1647,
-      "youtube_views": 259340,
+      "deezer_fans": 1655,
+      "youtube_views": 155876,
       "deezer_albums": 5
     },
-    "rank": 59,
-    "previous_rank": 58,
+    "rank": 60,
+    "previous_rank": 59,
     "evolution": "▼ 1"
   },
   {
     "name": "Said Chraibi",
     "category": "traditional",
-    "score": 0.1,
+    "score": 0.11,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/1d303496b077cde9ed6e44c3ce9f9369/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/1263350",
@@ -1131,13 +1150,13 @@
       "anghami": "https://play.anghami.com/search/Said%20Chraibi"
     },
     "metrics": {
-      "deezer_fans": 1015,
-      "youtube_views": 106149,
+      "deezer_fans": 1016,
+      "youtube_views": 106164,
       "deezer_albums": 2
     },
-    "rank": 60,
+    "rank": 61,
     "previous_rank": 60,
-    "evolution": "="
+    "evolution": "▼ 1"
   },
   {
     "name": "Driss El Maloumi",
@@ -1150,18 +1169,18 @@
       "anghami": "https://play.anghami.com/search/Driss%20El%20Maloumi"
     },
     "metrics": {
-      "deezer_fans": 2424,
-      "youtube_views": 9061,
+      "deezer_fans": 2432,
+      "youtube_views": 4854,
       "deezer_albums": 10
     },
-    "rank": 61,
-    "previous_rank": 59,
-    "evolution": "▼ 2"
+    "rank": 62,
+    "previous_rank": 61,
+    "evolution": "▼ 1"
   },
   {
     "name": "Amina Alaoui",
     "category": "traditional",
-    "score": 0.04,
+    "score": 0.05,
     "artist_image": "https://cdn-images.dzcdn.net/images/artist/8fa53e681d24f2efcc71589d8b845102/250x250-000000-80-0-0.jpg",
     "links": {
       "deezer": "https://www.deezer.com/artist/1041451",
@@ -1169,12 +1188,12 @@
       "anghami": "https://play.anghami.com/search/Amina%20Alaoui"
     },
     "metrics": {
-      "deezer_fans": 2032,
-      "youtube_views": 1455,
+      "deezer_fans": 2039,
+      "youtube_views": 2544,
       "deezer_albums": 7
     },
-    "rank": 62,
-    "previous_rank": 61,
+    "rank": 63,
+    "previous_rank": 62,
     "evolution": "▼ 1"
   },
   {
@@ -1192,27 +1211,8 @@
       "youtube_views": 0,
       "deezer_albums": 0
     },
-    "rank": 63,
-    "previous_rank": 63,
-    "evolution": "="
-  },
-  {
-    "name": "Hicham Mchbal",
-    "category": "traditional",
-    "score": 0.0,
-    "artist_image": "",
-    "links": {
-      "deezer": "",
-      "spotify": "https://open.spotify.com/search/Hicham%20Mchbal",
-      "anghami": "https://play.anghami.com/search/Hicham%20Mchbal"
-    },
-    "metrics": {
-      "deezer_fans": 0,
-      "youtube_views": 0,
-      "deezer_albums": 0
-    },
     "rank": 64,
-    "previous_rank": 64,
-    "evolution": "="
+    "previous_rank": 63,
+    "evolution": "▼ 1"
   }
 ]
